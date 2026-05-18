@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bienvenue sur la vitrine officielle du Club Informatique Universitaire. Découvrez nos activités, événements et projets tech.">
+    <title>Club Info — Landing Page Universitaire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <header role="banner" class="flex justify-between items-center bg-gray-100 p-4 shadow-sm">
+        <div class="logo">
+            <a href="#" aria-label="Accueil Club Info" class="text-xl font-bold text-blue-600">
+                Club Info
+            </a>
+        </div>
+        <nav role="navigation" aria-label="Navigation principale">
+            <ul class="flex gap-6 text-gray-700 font-medium">
+                <li><a href="#presentation" class="hover:text-blue-600 transition-colors">Présentation</a></li>
+                <li><a href="#evenements" class="hover:text-blue-600 transition-colors">Événements</a></li>
+                <li><a href="#dashboard" class="hover:text-blue-600 transition-colors">Tableau de Bord</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="max-w-6xl mx-auto px-4 py-8">
+
+        <section id="presentation" aria-labelledby="title-presentation" class="mb-12">
+            <h2 id="title-presentation" class="text-2xl font-bold text-gray-800 mb-4">Qui sommes-nous ?</h2>
+            <p class="text-gray-600 leading-relaxed">Le Club Info réunit les étudiants passionnés d'informatique, de développement logiciel, de cybersécurité et d'intelligence artificielle. Notre but est de partager nos connaissances à travers des projets concrets.</p>
+        </section>
+
+        <section id="evenements" aria-labelledby="title-evenements" class="bg-white rounded-xl p-6 shadow-md">
+    <h2 id="title-evenements" class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 border-blue-100">
+        Nos prochains événements
+    </h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
+            <div>
+                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-red-100 text-red-600 px-2 py-1 rounded mb-3">Défi</span>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Hackathon Inter-Universitaire</h3>
+                <p class="text-sm text-gray-500 mb-3 font-medium">
+                    Date : <time datetime="2026-06-15" class="text-blue-600">15 Juin 2026</time>
+                </p>
+                <p class="text-gray-600 text-sm leading-relaxed mb-4">Déterminez vos compétences lors d'un défi de code intensif de 24 heures.</p>
+            </div>
+            <a href="#" aria-label="S'inscrire au Hackathon Inter-Universitaire" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
+                S'inscrire
+            </a>
+        </article>
+
+        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
+            <div>
+                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-green-100 text-green-600 px-2 py-1 rounded mb-3">Workshop</span>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Workshop : Découverte de Django</h3>
+                <p class="text-sm text-gray-500 mb-3 font-medium">
+                    Date : <time datetime="2026-06-22" class="text-blue-600">22 Juin 2026</time>
+                </p>
+                <p class="text-gray-600 text-sm leading-relaxed mb-4">Apprenez à structurer un backend robuste et à gérer vos bases de données efficacement.</p>
+            </div>
+            <a href="#" aria-label="S'inscrire au Workshop Django" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
+                S'inscrire
+            </a>
+        </article>
+
+        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
+            <div>
+                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-purple-100 text-purple-600 px-2 py-1 rounded mb-3">Conférence</span>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Conférence Cybersécurité</h3>
+                <p class="text-sm text-gray-500 mb-3 font-medium">
+                    Date : <time datetime="2026-06-29" class="text-blue-600">29 Juin 2026</time>
+                </p>
+                <p class="text-gray-600 text-sm leading-relaxed mb-4">Introduction aux tests de pénétration et aux bonnes pratiques de sécurisation web.</p>
+            </div>
+            <a href="#" aria-label="S'inscrire à la Conférence Cybersécurité" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
+                S'inscrire
+            </a>
+        </article>
+
+    </div>
+</section>
+
+<section id="dashboard" aria-labelledby="title-dashboard" class="mt-12 bg-gray-900 text-white rounded-xl p-6 shadow-xl">
+    
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 border-b border-gray-800 pb-4 gap-4">
+        <div>
+            <h2 id="title-dashboard" class="text-2xl font-bold text-white flex items-center gap-2">
+                <span class="inline-block w-3 h-3 rounded-full bg-green-400 animate-pulse"></span>
+                Espace Membre — Club Info
+            </h2>
+            <p class="text-gray-400 text-sm mt-1">Suivi des activités et des adhésions en temps réel.</p>
+        </div>
+        <button id="btn-add-member" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded-lg shadow transition-all transform hover:scale-105 active:scale-95">
+            + Simuler une Adhésion
+        </button>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Total Membres</p>
+            <p id="stat-members" class="text-3xl font-extrabold text-blue-400 mt-1">142</p>
+        </div>
+        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Projets Actifs</p>
+            <p class="text-3xl font-extrabold text-green-400 mt-1">8</p>
+        </div>
+        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Budget Club</p>
+            <p class="text-3xl font-extrabold text-purple-400 mt-1">0 FCFA</p>
+        </div>
+    </div>
+
+    <div class="bg-gray-800 border border-gray-700 rounded-lg p-5">
+        <h3 class="text-lg font-bold text-gray-200 mb-4">Derniers Membres Inscrits</h3>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm text-gray-300">
+                <thead class="text-xs uppercase bg-gray-750 text-gray-400 border-b border-gray-700">
+                    <tr>
+                        <th class="py-3 px-4">Nom Complet</th>
+                        <th class="py-3 px-4">Spécialité</th>
+                        <th class="py-3 px-4">Statut</th>
+                    </tr>
+                </thead>
+                <tbody id="members-table-body" class="divide-y divide-gray-700">
+                    <tr class="hover:bg-gray-750 transition-colors">
+                        <td class="py-3 px-4 font-medium text-white">Hugues Melchisédek</td>
+                        <td class="py-3 px-4">Génie Logiciel (L1)</td>
+                        <td class="py-3 px-4"><span class="px-2 py-0.5 text-xs bg-green-900 text-green-300 rounded-full font-semibold">Actif</span></td>
+                    </tr>
+                    <tr class="hover:bg-gray-750 transition-colors">
+                        <td class="py-3 px-4 font-medium text-white">Mariam Diallo</td>
+                        <td class="py-3 px-4">Cybersécurité (L2)</td>
+                        <td class="py-3 px-4"><span class="px-2 py-0.5 text-xs bg-green-900 text-green-300 rounded-full font-semibold">Actif</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</section>
+
+    </main>
+
+    <footer role="contentinfo" class="bg-gray-800 text-gray-400 py-6 mt-12 text-center text-sm">
+        <p>&copy; 2026 Club Info Universitaire. Tous droits réservés.</p>
+        <p class="mt-2 text-gray-500">Développé avec rigueur en Vanilla Tech.</p>
+    </footer>
+
+</body>
+</html>
