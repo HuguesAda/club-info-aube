@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bienvenue sur la vitrine officielle du Club Informatique Universitaire. Découvrez nos activités, événements et projets tech.">
+    <title>Club Info — Landing Page Universitaire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <header role="banner">
+        <div class="logo">
+            <a href="#" aria-label="Accueil Club Info">Club Info</a>
+        </div>
+        <nav role="navigation" aria-label="Navigation principale">
+            <ul>
+                <li><a href="#presentation">Présentation</a></li>
+                <li><a href="#evenements">Événements</a></li>
+                <li><a href="#dashboard">Tableau de Bord</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section id="presentation" aria-labelledby="title-presentation">
+            <h2 id="title-presentation">Qui sommes-nous ?</h2>
+            <p>Le Club Info réunit les étudiants passionnés d'informatique, de développement logiciel, de cybersécurité et d'intelligence artificielle. Notre but est de partager nos connaissances à travers des projets concrets.</p>
+        </section>
+
+        <section id="evenements" aria-labelledby="title-evenements">
+            <h2 id="title-evenements">Nos prochains événements</h2>
+            
+            <div class="events-grid">
+                <article class="event-card">
+                    <h3>Hackathon Inter-Universitaire</h3>
+                    <p class="event-date">Date : <time datetime="2026-06-15">15 Juin 2026</time></p>
+                    <p>Déterminez vos compétences lors d'un défi de code intensif de 24 heures.</p>
+                    <a href="#" aria-label="S'inscrire au Hackathon Inter-Universitaire">S'inscrire</a>
+                </article>
+
+                <article class="event-card">
+                    <h3>Workshop : Découverte de Django</h3>
+                    <p class="event-date">Date : <time datetime="2026-06-22">22 Juin 2026</time></p>
+                    <p>Apprenez à structurer un backend robuste et à gérer vos bases de données efficacement.</p>
+                    <a href="#" aria-label="S'inscrire au Workshop Django">S'inscrire</a>
+                </article>
+
+                <article class="event-card">
+                    <h3>Conférence Cybersécurité</h3>
+                    <p class="event-date">Date : <time datetime="2026-06-29">29 Juin 2026</time></p>
+                    <p>Introduction aux tests de pénétration et aux bonnes pratiques de sécurisation web.</p>
+                    <a href="#" aria-label="S'inscrire à la Conférence Cybersécurité">S'inscrire</a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Club Info Universitaire. Tous droits réservés.</p>
+        <p>Développé avec rigueur en Vanilla Tech.</p>
+    </footer>
+
+</body>
+</html>

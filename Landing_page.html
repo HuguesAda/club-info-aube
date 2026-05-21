@@ -1,155 +1,209 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bienvenue sur la vitrine officielle du Club Informatique Universitaire. Découvrez nos activités, événements et projets tech.">
-    <title>Club Info — Landing Page Universitaire</title>
+    <title>Club Info U-Aube | Plateforme Officielle</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-gray-50 min-h-screen">
+<body class="bg-slate-950 text-slate-300 font-sans antialiased min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
 
-    <header role="banner" class="flex justify-between items-center bg-gray-100 p-4 shadow-sm">
-        <div class="logo">
-            <a href="#" aria-label="Accueil Club Info" class="text-xl font-bold text-blue-600">
-                Club Info
-            </a>
-        </div>
-        <nav role="navigation" aria-label="Navigation principale">
-            <ul class="flex gap-6 text-gray-700 font-medium">
-                <li><a href="#presentation" class="hover:text-blue-600 transition-colors">Présentation</a></li>
-                <li><a href="#evenements" class="hover:text-blue-600 transition-colors">Événements</a></li>
-                <li><a href="#dashboard" class="hover:text-blue-600 transition-colors">Tableau de Bord</a></li>
-                <li><a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="main-content" class="max-w-6xl mx-auto px-4 py-8">
-
-        <section id="presentation" aria-labelledby="title-presentation" class="mb-12">
-            <h2 id="title-presentation" class="text-2xl font-bold text-gray-800 mb-4">Qui sommes-nous ?</h2>
-            <p class="text-gray-600 leading-relaxed">Le Club Info réunit les étudiants passionnés d'informatique, de développement logiciel, de cybersécurité et d'intelligence artificielle. Notre but est de partager nos connaissances à travers des projets concrets.</p>
-        </section>
-
-        <section id="evenements" aria-labelledby="title-evenements" class="bg-white rounded-xl p-6 shadow-md">
-    <h2 id="title-evenements" class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2 border-blue-100">
-        Nos prochains événements
-    </h2>
-    
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
-        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
-            <div>
-                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-red-100 text-red-600 px-2 py-1 rounded mb-3">Défi</span>
-                <h3 class="text-lg font-bold text-gray-900 mb-2">Hackathon Inter-Universitaire</h3>
-                <p class="text-sm text-gray-500 mb-3 font-medium">
-                    Date : <time datetime="2026-06-15" class="text-blue-600">15 Juin 2026</time>
-                </p>
-                <p class="text-gray-600 text-sm leading-relaxed mb-4">Déterminez vos compétences lors d'un défi de code intensif de 24 heures.</p>
+    <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="document.querySelector('a[href=\'#presentation\']').click()">
+                <div class="w-10 h-10 bg-gradient-to-br from-brand-400 to-indigo-600 rounded-xl flex items-center justify-center shadow-lg shadow-brand-500/20 text-white font-bold text-xl">
+                    &lt;/&gt;
+                </div>
+                <span class="font-extrabold text-xl tracking-tight text-white hidden sm:block">Club Info U-Aube</span>
             </div>
-            <a href="#" aria-label="S'inscrire au Hackathon Inter-Universitaire" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
-                S'inscrire
-            </a>
-        </article>
-
-        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
-            <div>
-                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-green-100 text-green-600 px-2 py-1 rounded mb-3">Workshop</span>
-                <h3 class="text-lg font-bold text-gray-900 mb-2">Workshop : Découverte de Django</h3>
-                <p class="text-sm text-gray-500 mb-3 font-medium">
-                    Date : <time datetime="2026-06-22" class="text-blue-600">22 Juin 2026</time>
-                </p>
-                <p class="text-gray-600 text-sm leading-relaxed mb-4">Apprenez à structurer un backend robuste et à gérer vos bases de données efficacement.</p>
+            
+            <div class="flex items-center space-x-1 sm:space-x-4 bg-slate-900/50 p-1.5 rounded-full border border-slate-800">
+                <a href="#presentation" class="px-4 py-2 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-all duration-300">Accueil</a>
+                <a href="#dashboard" class="px-4 py-2 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-all duration-300">Dashboard</a>
+                <a href="#contact" id="link-contact" class="px-4 py-2 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-all duration-300">Contact</a>
             </div>
-            <a href="#" aria-label="S'inscrire au Workshop Django" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
-                S'inscrire
-            </a>
-        </article>
+        </div>
+    </nav>
 
-        <article class="flex flex-col justify-between border border-gray-100 bg-gray-50 rounded-lg p-5 hover:shadow-lg hover:border-blue-200 transition-all duration-300">
-            <div>
-                <span class="inline-block text-xs font-semibold uppercase tracking-wider bg-purple-100 text-purple-600 px-2 py-1 rounded mb-3">Conférence</span>
-                <h3 class="text-lg font-bold text-gray-900 mb-2">Conférence Cybersécurité</h3>
-                <p class="text-sm text-gray-500 mb-3 font-medium">
-                    Date : <time datetime="2026-06-29" class="text-blue-600">29 Juin 2026</time>
-                </p>
-                <p class="text-gray-600 text-sm leading-relaxed mb-4">Introduction aux tests de pénétration et aux bonnes pratiques de sécurisation web.</p>
+    <main class="flex-1 flex flex-col w-full">
+
+        <div id="vue-vitrine" class="w-full relative">
+            
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] opacity-20 pointer-events-none blur-[100px] bg-gradient-to-b from-brand-500 to-transparent"></div>
+
+            <div class="max-w-6xl mx-auto px-6 pt-40 pb-24 relative z-10 space-y-32">
+                
+                <section id="presentation" class="text-center max-w-4xl mx-auto">
+                    <div class="inline-flex items-center space-x-2 bg-brand-500/10 border border-brand-500/20 text-brand-400 px-4 py-2 rounded-full text-sm font-semibold mb-8">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                        </span>
+                        <span>Inscriptions ouvertes pour la session 2026</span>
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-tight mb-8">
+                        Façonnez le web, <br>
+                        <span class="bg-gradient-to-r from-brand-400 via-indigo-400 to-purple-400 text-transparent bg-clip-text">maîtrisez le code.</span>
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-slate-400 leading-relaxed mb-12 max-w-2xl mx-auto">
+                        Le Club Info de l'Université Aube Nouvelle est l'écosystème parfait pour les passionnés de technologie. Devenez un développeur d'exception au contact d'étudiants motivés.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left mt-16">
+                        <div class="bg-slate-900/50 border border-slate-800 p-8 rounded-3xl hover:-translate-y-2 hover:border-brand-500/50 transition-all duration-300 group">
+                            <div class="w-12 h-12 bg-slate-800 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">🌐</div>
+                            <h3 class="text-xl font-bold text-white mb-3">Développement Web</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Création d'applications modernes, d'architectures robustes (Django, Python) et d'interfaces réactives.</p>
+                        </div>
+                        <div class="bg-slate-900/50 border border-slate-800 p-8 rounded-3xl hover:-translate-y-2 hover:border-indigo-500/50 transition-all duration-300 group">
+                            <div class="w-12 h-12 bg-slate-800 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">⚙️</div>
+                            <h3 class="text-xl font-bold text-white mb-3">Maintenance & Système</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Ateliers pratiques sur l'architecture matérielle, le diagnostic de pannes et la configuration réseau.</p>
+                        </div>
+                        <div class="bg-slate-900/50 border border-slate-800 p-8 rounded-3xl hover:-translate-y-2 hover:border-purple-500/50 transition-all duration-300 group">
+                            <div class="w-12 h-12 bg-slate-800 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">🚀</div>
+                            <h3 class="text-xl font-bold text-white mb-3">Projets & Leadership</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Travail en équipe sur des cahiers des charges réels, prise de parole en public et gestion de projets.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact" class="max-w-4xl mx-auto">
+                    <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 p-10 md:p-14 rounded-[2.5rem] relative overflow-hidden shadow-2xl">
+                        <div class="absolute -right-20 -top-20 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl"></div>
+                        
+                        <div class="relative z-10 text-center mb-10">
+                            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Rejoignez l'aventure</h2>
+                            <p class="text-slate-400 text-lg">Une question ? Une idée de projet ? Notre équipe est à votre écoute.</p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex items-center space-x-5 bg-slate-900/80 p-6 rounded-2xl border border-slate-800/80">
+                                <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl">📍</div>
+                                <div>
+                                    <h4 class="font-bold text-white">Campus</h4>
+                                    <p class="text-sm text-slate-400 mt-1">Université Aube Nouvelle<br>Ouagadougou</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-5 bg-slate-900/80 p-6 rounded-2xl border border-slate-800/80">
+                                <div class="w-14 h-14 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center text-2xl">✉️</div>
+                                <div>
+                                    <h4 class="font-bold text-white">Secrétariat</h4>
+                                    <p class="text-sm text-slate-400 mt-1">contact@clubinfo-aube.bf<br>Réponse sous 24h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
             </div>
-            <a href="#" aria-label="S'inscrire à la Conférence Cybersécurité" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded transition-colors mt-auto">
-                S'inscrire
-            </a>
-        </article>
-
-    </div>
-</section>
-
-<section id="dashboard" aria-labelledby="title-dashboard" class="mt-12 bg-gray-900 text-white rounded-xl p-6 shadow-xl">
-    
-    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 border-b border-gray-800 pb-4 gap-4">
-        <div>
-            <h2 id="title-dashboard" class="text-2xl font-bold text-white flex items-center gap-2">
-                <span class="inline-block w-3 h-3 rounded-full bg-green-400 animate-pulse"></span>
-                Espace Membre — Club Info
-            </h2>
-            <p class="text-gray-400 text-sm mt-1">Suivi des activités et des adhésions en temps réel.</p>
         </div>
-        <button id="btn-add-member" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2 px-4 rounded-lg shadow transition-all transform hover:scale-105 active:scale-95">
-            + Simuler une Adhésion
-        </button>
-    </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
-        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
-            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Total Membres</p>
-            <p id="stat-members" class="text-3xl font-extrabold text-blue-400 mt-1">142</p>
-        </div>
-        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
-            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Projets Actifs</p>
-            <p class="text-3xl font-extrabold text-green-400 mt-1">8</p>
-        </div>
-        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
-            <p class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Budget Club</p>
-            <p class="text-3xl font-extrabold text-purple-400 mt-1">0 FCFA</p>
-        </div>
-    </div>
 
-    <div class="bg-gray-800 border border-gray-700 rounded-lg p-5">
-        <h3 class="text-lg font-bold text-gray-200 mb-4">Derniers Membres Inscrits</h3>
-        
-        <div class="overflow-x-auto">
-            <table class="w-full text-left text-sm text-gray-300">
-                <thead class="text-xs uppercase bg-gray-750 text-gray-400 border-b border-gray-700">
-                    <tr>
-                        <th class="py-3 px-4">Nom Complet</th>
-                        <th class="py-3 px-4">Spécialité</th>
-                        <th class="py-3 px-4">Statut</th>
-                    </tr>
-                </thead>
-                <tbody id="members-table-body" class="divide-y divide-gray-700">
-                    <tr class="hover:bg-gray-750 transition-colors">
-                        <td class="py-3 px-4 font-medium text-white">Hugues Melchisédek</td>
-                        <td class="py-3 px-4">Génie Logiciel (L1)</td>
-                        <td class="py-3 px-4"><span class="px-2 py-0.5 text-xs bg-green-900 text-green-300 rounded-full font-semibold">Actif</span></td>
-                    </tr>
-                    <tr class="hover:bg-gray-750 transition-colors">
-                        <td class="py-3 px-4 font-medium text-white">Mariam Diallo</td>
-                        <td class="py-3 px-4">Cybersécurité (L2)</td>
-                        <td class="py-3 px-4"><span class="px-2 py-0.5 text-xs bg-green-900 text-green-300 rounded-full font-semibold">Actif</span></td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
+        <div id="dashboard" class="max-w-7xl mx-auto w-full px-6 pt-32 pb-24 hidden">
+            
+            <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-2">Base de données membres</h2>
+                    <p class="text-slate-400 flex items-center">
+                        Total inscrits : 
+                        <span id="stat-members" class="ml-2 bg-brand-500/20 text-brand-400 px-3 py-1 rounded-lg text-sm font-bold border border-brand-500/30">0</span>
+                    </p>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <div class="relative group w-full sm:w-72">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                            <svg class="h-5 w-5 text-slate-500 group-focus-within:text-brand-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                        </div>
+                        <input type="text" id="search-input" placeholder="Rechercher..." class="w-full bg-slate-900/50 text-white border border-slate-800 rounded-xl pl-11 pr-4 py-3 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 placeholder-slate-500 transition-all shadow-inner">
+                    </div>
+                    
+                    <button id="btn-add-member" class="bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm px-6 py-3 rounded-xl transition-all shadow-lg shadow-brand-500/25 active:scale-95 flex items-center justify-center space-x-2 whitespace-nowrap">
+                        <span class="text-lg leading-none">+</span>
+                        <span>Nouveau membre</span>
+                    </button>
+                </div>
+            </div>
 
-</section>
+            <div class="bg-slate-900/40 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl backdrop-blur-sm">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-900/80 text-slate-400 text-xs uppercase tracking-wider font-semibold border-b border-slate-800">
+                            <tr>
+                                <th class="py-5 px-6">Identité</th>
+                                <th class="py-5 px-6">Spécialité & Niveau</th>
+                                <th class="py-5 px-6">Statut</th>
+                                <th class="py-5 px-6 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="members-table-body" class="divide-y divide-slate-800/50 text-sm">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
 
     </main>
 
-    <footer role="contentinfo" class="bg-gray-800 text-gray-400 py-6 mt-12 text-center text-sm">
-        <p>&copy; 2026 Club Info Universitaire. Tous droits réservés.</p>
-        <p class="mt-2 text-gray-500">Développé avec rigueur en Vanilla Tech.</p>
-    </footer>
+    <div id="modal-add-member" class="fixed inset-0 bg-slate-950/60 backdrop-blur-md flex items-center justify-center hidden z-[100] p-4 transition-opacity">
+        <div class="bg-slate-900 border border-slate-700/50 rounded-3xl p-8 w-full max-w-md shadow-2xl shadow-black/50 transform transition-transform">
+            
+            <div class="flex items-center justify-between mb-8">
+                <h3 class="text-xl font-bold text-white">Ajouter un profil</h3>
+                <button type="button" id="btn-cancel-modal" class="text-slate-500 hover:text-white transition-colors">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            
+            <form id="form-add-member" class="space-y-5">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Nom Complet</label>
+                    <input type="text" id="input-nom" required placeholder="Ex: Mariam Diallo" class="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-sm transition-all placeholder-slate-600 shadow-inner">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Spécialité & Niveau</label>
+                    <input type="text" id="input-specialite" required placeholder="Ex: Génie Logiciel (L2)" class="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-sm transition-all placeholder-slate-600 shadow-inner">
+                </div>
+                
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white py-3.5 rounded-xl text-sm font-semibold transition-all shadow-lg shadow-brand-500/25 active:scale-[0.98]">
+                        Enregistrer l'étudiant
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
 
+    <script src="app.js"></script>
 </body>
 </html>
